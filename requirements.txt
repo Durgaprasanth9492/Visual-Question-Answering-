@@ -1,0 +1,6 @@
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.42.2
+torch==2.6.0+cpu
+transformers==4.49.0
+Pillow==11.1.0
